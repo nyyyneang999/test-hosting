@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NOVA Store — thoughtfully selected everyday essentials." />
+  <title>NOVA Store | Everyday essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="announcement-bar">A little something for your everyday <span>— free shipping on orders over $100</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NOVA Store home">NOVA<span>.</span></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#shop" class="nav-link">Shop</a>
+      <a href="#story" class="nav-link">Our story</a>
+    </nav>
+
+    <div class="header-actions">
+      <label class="search-box" for="search-input">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="m16 16 5 5"></path>
+        </svg>
+        <input id="search-input" type="search" placeholder="Search products..." autocomplete="off" />
+      </label>
+      <button class="cart-button" id="open-cart" type="button" aria-label="Open shopping cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="9.5" cy="19.5" r="1.2"></circle>
+          <circle cx="17.5" cy="19.5" r="1.2"></circle>
+        </svg>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE EVERYDAY EDIT</p>
+        <h1>Good things.<br /><em>Better days.</em></h1>
+        <p class="hero-description">Thoughtful essentials for the way you live, work, and explore. Find your next
+          everyday favorite.</p>
+        <a class="primary-button" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> Curated with care. Made for real life.</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=85"
+          alt="Carefully styled everyday fashion essentials" />
+        <div class="hero-sticker"><span>THE</span><strong>GOOD<br />EDIT</strong><span>VOL. 01</span></div>
+        <div class="hero-image-caption">A collection of things<br />worth keeping.</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+
+    <section class="benefits" aria-label="Store benefits">
+      <div><span class="benefit-icon">✳</span><span><strong>Thoughtfully selected</strong><small>Quality over
+            quantity</small></span></div>
+      <div><span class="benefit-icon">↗</span><span><strong>Easy delivery</strong><small>Free over $100</small></span>
+      </div>
+      <div><span class="benefit-icon">♡</span><span><strong>Made for everyday</strong><small>Useful, beautiful
+            things</small></span></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR FAVORITE</p>
+          <h2>The collection<span>.</span></h2>
+        </div>
+        <p class="section-description">A considered mix of pieces<br />to make every day feel better.</p>
+      </div>
+
+      <div class="shop-toolbar">
+        <div class="category-list" id="category-list" aria-label="Filter by category">
+          <button class="category-button active" type="button" data-category="All">All pieces <span>08</span></button>
+          <button class="category-button" type="button" data-category="Shoes">Shoes</button>
+          <button class="category-button" type="button" data-category="Tech">Tech</button>
+          <button class="category-button" type="button" data-category="Accessories">Accessories</button>
+          <button class="category-button" type="button" data-category="Bags">Bags</button>
+        </div>
+        <label class="sort-control" for="sort-select">Sort by
+          <select id="sort-select">
+            <option value="featured">Featured</option>
+            <option value="low-high">Price: low to high</option>
+            <option value="high-low">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="results-line"><span id="results-count">Showing 8 products</span><span>HANDPICKED FOR YOU</span></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85"
+          alt="Warm, minimal retail store interior" loading="lazy" />
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow">A NOTE FROM NOVA</p>
+        <h2>Less, but<br /><em>more meaningful.</em></h2>
+        <p>We believe the things you use every day should feel a little more special. NOVA brings together useful,
+          well-designed pieces that earn their place in your life.</p>
+        <a href="#shop" class="text-link">Shop our picks <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">NOVA<span>.</span></a>
+    <p>Good things for everyday living.</p>
+    <span>© <span id="current-year"></span> NOVA STORE. DEMO PROJECT.</span>
+  </footer>
+
+  <div class="overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Your cart <span id="drawer-item-count">(0)</span></h2>
+      </div>
+      <button class="icon-button" id="close-cart" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+      <p class="shipping-note">Shipping and taxes are calculated at checkout.</p>
+      <button class="checkout-button" id="checkout-button" type="button">Continue to checkout <span>→</span></button>
+      <p class="demo-note">Demo checkout — no payment will be taken.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
